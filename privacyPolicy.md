@@ -1,6 +1,6 @@
 # Privacy Policy for Luma Milk: Nursing Tracker
 
-Last updated: April 29, 2026
+Last updated: May 2, 2026
 
 Luma Milk: Nursing Tracker ("Luma Milk", "we", "our", or "the app") helps parents and caregivers track nursing, pumping, bottle feeds, and stored breast milk. This Privacy Policy explains what information is handled by the app and how it is used.
 
@@ -25,11 +25,11 @@ If you allow notifications, the app may schedule local reminders for storage che
 
 ## Purchases and Subscriptions
 
-Luma Milk uses Apple In-App Purchase and Adapty to provide subscriptions, paywalls, purchase restoration, and subscription status checks.
+Luma Milk uses Apple In-App Purchase and RevenueCat to provide subscriptions, paywalls, purchase restoration, and subscription status checks.
 
 Apple processes payments. We do not receive or store your payment card details.
 
-Adapty may process information needed to provide subscription functionality, such as purchase history, subscription status, paywall/placement events, app and device technical information, and anonymous installation or profile identifiers. In our SDK configuration, IDFA collection and IP address collection are disabled where supported.
+RevenueCat may process information needed to provide subscription functionality, such as purchase history, subscription status, paywall events, app and device technical information, and anonymous app user identifiers. We do not use RevenueCat to collect health or fitness data, payment card details, precise location, contacts, or advertising identifiers.
 
 ## CSV Export
 
@@ -52,7 +52,7 @@ We do not sell your personal information.
 The app uses:
 
 - Apple services, including iOS, local notifications, SwiftData/local device storage, and App Store In-App Purchase.
-- Adapty for subscription management, paywall delivery, purchase status, and purchase restoration.
+- RevenueCat for subscription management, paywall delivery, purchase status, and purchase restoration.
 
 These providers process information according to their own terms and privacy policies.
 
@@ -60,7 +60,7 @@ These providers process information according to their own terms and privacy pol
 
 Your app logs remain on your device until you delete them, use the in-app delete data option, or uninstall the app. Deleting app data removes your local baby profile, logs, stash items, stash history, and active timer data from the device.
 
-Subscription and purchase records may be retained by Apple and Adapty as needed for purchase validation, restoration, fraud prevention, legal obligations, and service operation.
+Subscription and purchase records may be retained by Apple and RevenueCat as needed for purchase validation, restoration, fraud prevention, legal obligations, analytics, and service operation.
 
 ## Children's Privacy
 
@@ -72,7 +72,7 @@ We use platform-provided storage and Apple purchase systems to help protect app 
 
 ## International Processing
 
-Third-party service providers such as Apple and Adapty may process information in countries other than your own, subject to their privacy practices and applicable law.
+Third-party service providers such as Apple and RevenueCat may process information in countries other than your own, subject to their privacy practices and applicable law.
 
 ## Changes to This Policy
 
